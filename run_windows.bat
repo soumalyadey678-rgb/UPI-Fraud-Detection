@@ -1,0 +1,6 @@
+@echo off
+echo Installing required packages...
+pip install -r requirements.txt
+echo Starting SentinelPay Dashboard...
+streamlit run app.py
+pause
